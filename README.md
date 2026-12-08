@@ -10,7 +10,8 @@ Landing page pessoal de **Carlos Alberto Araújo Serra Nunes**, feita para dois 
 
 - **Hero em Full HD com a sua imagem** (no computador), montado em camadas: fundo ampliado 4× com IA (Swin2SR, rodando no PC), o nome **CARLOS inteiro em vetor** (nítido em qualquer tela), você recortado na frente e o degradê continuando até o fim do hero. Menu real por cima, textos corrigidos e áreas clicáveis sobre os botões da imagem. Título **"Código que vira cliente."** com a última palavra girando (pedido, venda, resultado) e a sua foto nova no cartão. Animações: entrada em sequência (fundo → nome → você), brilho que percorre o nome, luz que respira atrás de você, profundidade com o mouse (cada camada se move numa distância) e paralaxe na rolagem. No celular, a versão montada a partir dela (retrato de perfil na frente do nome **CARLOS**, cartão de destaques e **selo giratório** que acelera com a rolagem).
 - **Paralaxe** no hero (rolagem e mouse), faixa de tecnologias que inverte com a direção da rolagem, manifesto que acende palavra por palavra e fotos com revelação por máscara.
-- **Portfólio logo depois do hero**, em anel 3D giratório: a rolagem gira o anel com os 8 projetos reais (capturas dos sites no ar, em alta resolução 2×). Também gira com setas, teclado (← → Home End), clique e arrasto.
+- **Portfólio logo depois do hero**, em anel 3D giratório: a rolagem gira o anel com os 10 projetos reais (capturas dos sites no ar e do sistema de estoque, em alta resolução 2×). O total do painel (`/ 10`) é contado automaticamente a partir dos cartões. Também gira com setas, teclado (← → Home End), clique e arrasto.
+- **Case de sistema com banco de dados** (`#sistema`, logo depois dos projetos): o WMS de estoque e vendas (SQL, PostgreSQL, SQLite, servidor próprio com HTTPS e backup), com três capturas do sistema rodando com dados fictícios, números (200+ testes), como roda, decisões de engenharia e botões para o código e para o orçamento. Estilos em `assets/css/system.css`.
 - **Para recrutadores logo depois dos projetos**: disponível com início imediato, destaque **Especialista em Claude Code**, stack e diferenciais.
 - **Serviços como vitrine**: cada serviço abre mostrando um projeto real, o que vem incluso, prazo e o botão "Quero um orçamento disso".
 - **Pacotes a partir de R$ 500** (Essencial, Profissional e Sob medida), com **30 dias de garantia** para ajustes e bugs e **demonstração ao vivo** na entrega. O botão "Quero este" já leva o pacote para o orçamento.
@@ -31,7 +32,8 @@ Landing page pessoal de **Carlos Alberto Araújo Serra Nunes**, feita para dois 
 |---|---|
 | WhatsApp, e-mail, LinkedIn, Instagram | `assets/js/config.js` (campo vazio = botão escondido) |
 | Textos de qualquer seção | `index.html` (cada seção tem um comentário com o nome dela) |
-| Um projeto do portfólio | `index.html`, seção `PROJETOS`: cada `<li class="ring__card">` é um projeto (título, descrição, tecnologias e links). O painel lê tudo de lá. |
+| Um projeto do portfólio | `index.html`, seção `PROJETOS`: cada `<li class="ring__card">` é um projeto (título, descrição, tecnologias e links). O painel lê tudo de lá, inclusive o total. |
+| O case do sistema (WMS) | `index.html`, seção `#sistema`; estilos em `assets/css/system.css`; capturas em `assets/img/projects/wms-*.webp`. O sistema aparece com dados fictícios e sem o nome do cliente. |
 | A captura de um projeto | troque as duas imagens em `assets/img/projects/`: `nome.webp` (960 × 600) e `nome-1600.webp` (1600 × 1000), em WebP |
 | A disponibilidade | procure por "Disponível agora" e "INÍCIO IMEDIATO" no `index.html` |
 | Ícone da aba e do celular | `assets/img/favicon-*.png`, `icon-*.png` e `favicon.svg` |
@@ -87,7 +89,7 @@ Se preferir publicar direto da `main` (um comando só), em **Settings → Pages*
 - [ ] Preencher `linkedin` (recrutadores procuram).
 - [x] Disponibilidade: início imediato.
 - [ ] Testar o link no WhatsApp (a prévia deve mostrar o hero).
-- [ ] Conferir se todos os 8 projetos continuam no ar.
+- [ ] Conferir se todos os projetos com site no ar (9 de 10; o WMS roda em servidor próprio e só tem o código no GitHub) continuam funcionando.
 
 ## Tecnologia
 

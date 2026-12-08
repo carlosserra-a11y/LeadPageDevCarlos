@@ -283,6 +283,7 @@ export function initRing({ gsap, ScrollTrigger, lenis, reduced }) {
 
   const panel = {
     num: section.querySelector('[data-ring-num]'),
+    total: section.querySelector('[data-ring-total]'),
     name: section.querySelector('[data-ring-name]'),
     type: section.querySelector('[data-ring-type]'),
     desc: section.querySelector('[data-ring-desc]'),
@@ -296,6 +297,8 @@ export function initRing({ gsap, ScrollTrigger, lenis, reduced }) {
     animated: section.querySelectorAll('[data-ring-anim]'),
   };
   const data = cards.map(readCard);
+  /* o total vem da quantidade de cartões: acrescentar um projeto não exige mexer aqui */
+  if (panel.total) panel.total.textContent = `/ ${String(count).padStart(2, '0')}`;
 
   /* o anel vira só visual; o painel traz os links acessíveis */
   section.classList.add('is-ring');
