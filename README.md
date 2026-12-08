@@ -46,7 +46,7 @@ Landing page pessoal de **Carlos Alberto Araújo Serra Nunes**, feita para dois 
 | Foto do cartão do hero | `assets/img/hero/carlos-card.webp` (600 × 600) |
 | Um serviço (texto, itens, captura) | `index.html`, seção `SERVIÇOS`: cada `<details class="offer">` |
 | Pacotes e preços | `index.html`, bloco `pacotes` (dentro de SERVIÇOS) |
-| Currículo | edite `scripts/curriculo.html` e gere o PDF no Chrome (Ctrl+P → Salvar como PDF, A4, sem margens, com gráficos de fundo) em `assets/docs/curriculo-carlos-serra.pdf` |
+| Currículo | o PDF do site (`assets/docs/curriculo-carlos-serra.pdf`) é a versão v3, feita fora deste repositório; para trocar, substitua o arquivo por outro PDF com o mesmo nome. **Não gere por `scripts/curriculo.html`**: é o modelo antigo e sobrescreveria o v3. |
 | Link de avaliação no Google | `googleReview` em `assets/js/config.js` (vazio = botão escondido) |
 | Google Analytics | `analytics.googleId` em `assets/js/config.js` (ID `G-…`; vazio = nada carrega) |
 | Opções do orçamento | `index.html`, `<form data-contact-form>`; a mensagem é montada em `assets/js/lib/message.js` |
